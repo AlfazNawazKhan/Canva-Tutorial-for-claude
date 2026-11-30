@@ -1,11 +1,4 @@
-# Video Guide: Complete Graphic Design Crash Course in Canva
-
-**Original Tutorial**: Canva Tutorial for Beginners 2026 | Complete Graphic Design Crash Course Step by Step  
-**Instructor**: SOFTOUCH DESIGNS
-
----
-
-## 📌 Summary
+# 📌 Summary
 A structured beginner crash course teaching essential Canva features: file uploading, image cropping, frame masking shortcuts, color palette generation, photo filters, and exporting.
 
 ---
